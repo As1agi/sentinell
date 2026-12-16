@@ -39,7 +39,7 @@ Download `sentinel-v0.1.0-beta.0-linux-amd64.tar.gz` from the [GitHub Releases](
 
 
 ```bash
-wget wget https://github.com/As1agi/sentinell/archive/refs/tags/v0.1.0beta.zip
+wget https://github.com/As1agi/sentinell/archive/refs/tags/v0.1.0beta.zip
 ```
 
 #### 2. Extract Archive
