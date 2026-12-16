@@ -35,11 +35,11 @@ chmod +x ./*.sh && \
 
 #### 1. Download Release
 
-Download `sentinel-v0.1.0-beta.0-linux-amd64.tar.gz` from the [GitHub Releases](https://github.com/As1agi/sentinel/releases/download/v0.1.0beta ) page, or pull it via `wget`:
+Download `sentinel-v0.1.0-beta.0-linux-amd64.tar.gz` from the [GitHub Releases](https://github.com/As1agi/sentinell/archive/refs/tags/v0.1.0beta.zip) page, or pull it via `wget`:
 
 
 ```bash
-wget  https://github.com/As1agi/sentinel/releases/download/v0.1.0beta/sentinel-v0.1.0-beta.0-linux-amd64.tar.gz
+wget wget https://github.com/As1agi/sentinell/archive/refs/tags/v0.1.0beta.zip
 ```
 
 #### 2. Extract Archive
@@ -47,8 +47,8 @@ wget  https://github.com/As1agi/sentinel/releases/download/v0.1.0beta/sentinel-v
 Bash
 
 ```bash
-tar -xzf sentinel-v0.1.0-beta.0-linux-amd64.tar.gz
-cd sentinel-v0.1.0-beta.0-linux-amd64
+unzip v0.1.0beta.zip
+cd v0.1.0beta
 ```
 
 #### 3. Run Sentinel
